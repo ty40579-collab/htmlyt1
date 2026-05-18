@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sports Public Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <button class="theme-btn" onclick="toggleTheme()">🌙 Dark / Light</button>
+
+    <div class="header">
+        <h1>🏆 Sports Analytics Public Dashboard</h1>
+        <p>User View: Matches, Standings and Player Statistics Only</p>
+    </div>
+
+    <div class="cards">
+        <div class="card">Teams<br><span id="totalTeams">0</span></div>
+        <div class="card">Players<br><span id="totalPlayers">0</span></div>
+        <div class="card">Matches<br><span id="totalMatches">0</span></div>
+        <div class="card">Best Rating<br><span id="bestRating">0</span></div>
+    </div>
+
+    <h2>🔥 Match Results / Upcoming Matches</h2>
+    <div class="matches" id="matchesBox"></div>
+
+    <h2>🏅 Team Rankings</h2>
+
+    <table class="ranking-table">
+        <thead>
+            <tr>
+                <th>Rank</th>
+                <th>Team</th>
+                <th>Matches</th>
+                <th>Wins</th>
+                <th>Losses</th>
+                <th>Points</th>
+            </tr>
+        </thead>
+        <tbody id="rankingBody"></tbody>
+    </table>
+
+    <h2>Top Player Performance</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Player</th>
+                <th>Team</th>
+                <th>Goals/Runs</th>
+                <th>Assists</th>
+                <th>Stamina</th>
+                <th>Rating</th>
+            </tr>
+        </thead>
+        <tbody id="playerTableBody"></tbody>
+    </table>
+
+    <h2>Player Ratings Chart</h2>
+    <div class="chart-container">
+        <canvas id="ratingChart"></canvas>
+    </div>
+
+    <h2>Team Wins Distribution</h2>
+    <div class="chart-container">
+        <canvas id="teamPieChart"></canvas>
+    </div>
+
+    <h2>Search Player From Oracle</h2>
+
+    <input type="text" id="searchInput" placeholder="Enter player name">
+    <button onclick="searchPlayer()">Search</button>
+
+    <p id="result"></p>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

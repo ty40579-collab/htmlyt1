@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Select Role</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .role-box {
+            background: white;
+            color: #203a43;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        button {
+            display: block;
+            width: 260px;
+            padding: 15px;
+            margin: 15px auto;
+            border: none;
+            border-radius: 12px;
+            background: #e67e22;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #d35400;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="role-box">
+        <h1>🏆 Select User Role</h1>
+
+    <button onclick="location.href='/login?role=admin'">Admin Login</button>
+    
+    <button onclick="location.href='/login?role=coach'">Coach Login</button>
+        <button onclick="location.href='/viewer'">User / Viewer</button>
+    </div>
+
+</body>
+
+</html>
